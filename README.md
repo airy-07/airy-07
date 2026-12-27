@@ -1,52 +1,53 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/airy-07/my-portfolio/main/banner.jpg" alt="Zasya's Profile Banner" width="100%" />
+  <img src="assets/banner.svg" width="100%" alt="Zasya. Building small, useful web apps. A pixel-art desk at night with two monitors, a small robot, and a sleeping orange cat." />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=airy-07&color=2ea44f&style=flat&label=Profile+Views" alt="Profile Views" />
-  <img src="https://img.shields.io/github/stars/airy-07/airy-07?style=flat&color=2ea44f&label=Stars" alt="Stars" />
-  <img src="https://img.shields.io/github/last-commit/airy-07/airy-07?style=flat&color=2ea44f&label=Last%20Commit" alt="Last Commit" />
+  <img src="assets/cat-anime-1.webp" width="240" alt="An orange tabby cat sits and meows, stretches, then strolls along with its tail up" />
 </p>
+
+Hi, I'm **Zasya** 👋 I'm a hobbyist coder who builds small, useful tools first, then figures out the "why" behind the code along the way. Right now I'm sharpening my Next.js, Tailwind CSS, and Firebase.
+
+> My best bug fixes always happen right after I say "okay, last one, then I'll sleep." 🌙
+
+## Projects
+
+<img align="left" src="assets/finance.svg" width="64" alt="" />
+
+**[Finance Airy](https://finance-airy.com/)**<br />
+AI-powered personal finance app for tracking income, expenses, and everyday budgeting.<br />
+<sub>Next.js and Firebase</sub>
+
+<br clear="left" />
+
+<img align="left" src="assets/surat.svg" width="64" alt="" />
+
+**[Surat](https://surat-8ae32.web.app)**<br />
+Web app for creating and managing official letter numbering records.<br />
+<sub>Firebase</sub>
+
+<br clear="left" />
+
+<img align="left" src="assets/kost.svg" width="64" alt="" />
+
+**Kost Airy**<br />
+Boarding-house (*kost*) management portal, in the works as my next learning project.<br />
+<sub>Next.js and Firebase</sub>
+
+<br clear="left" />
+
+## GitHub activity
 
 <p align="center">
-  <img src="cat.svg" width="480" alt="Orange tabby cat walking across the screen, curling up for a nap, then waking up again" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=airy-07&theme=gruvbox" width="49%" alt="Zasya's GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=airy-07&theme=gruvbox" width="49%" alt="Languages used across repositories" />
 </p>
-
----
-
-### 💫 About Me
-
-Hi, I'm **Zasya** 👋 — a **hobbyist coder** who loves exploring code and building exciting projects. For me, learning programming is a fun and challenging hobby that fills my spare time!
-
-- 🌱 **Currently sharpening:** Next.js, Tailwind CSS, and Firebase.
-- 🎯 **What drives me:** building small, useful tools first, then figuring out the "why" behind the code as I go.
-- ✉️ **Reach me at:** [wanschool04@gmail.com](mailto:wanschool04@gmail.com)
-- ⚡ **Fun fact:** *"My best bug fixes always happen right after I say 'okay, last one, then I'll sleep.' 🌙💻"*
-
-### 🚀 Projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[Finance Airy](https://finance-airy.com/)** | AI-powered personal finance app for tracking income, expenses, and everyday budgeting. | Next.js · Firebase |
-| **[Surat](https://surat-8ae32.web.app)** | Web app for creating and managing official letter/document numbering records. | Firebase |
-| **Kost Airy** | A boarding-house (*kost*) management portal — currently in the works as my next learning project. | Next.js · Firebase |
-
----
-
-<h3 align="center">My GitHub Stats 📊</h3>
-
 <p align="center">
-  <a href="https://github.com/airy-07"><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=airy-07&theme=tokyonight" alt="Zasya's GitHub Stats" width="48.5%" /></a>
-  <a href="https://github.com/airy-07"><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=airy-07&theme=tokyonight" alt="Most Used Languages" width="48.5%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=airy-07&background=282828&border=282828&stroke=504945&ring=fabd2f&fire=fe8019&currStreakNum=fabd2f&currStreakLabel=fabd2f&sideNums=8ec07c&sideLabels=8ec07c&dates=a89984" width="98%" alt="GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/airy-07"><img src="https://streak-stats.demolab.com/?user=airy-07&theme=tokyonight&background=0d1117&ring=ec4899&fire=ec4899&currStreakNum=ec4899&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=false&border=30363d" alt="GitHub Streak" width="98%" /></a>
-</p>
+## Say hi
 
----
+Email me at [wanschool04@gmail.com](mailto:wanschool04@gmail.com).
 
-<p align="center">
-  <a href="https://github.com/airy-07" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:wanschool04@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
+<img src="https://komarev.com/ghpvc/?username=airy-07&color=d79921&style=flat&label=Profile+views" alt="Profile view counter" />
