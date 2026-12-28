@@ -20,6 +20,22 @@ Collection of numerical methods and physics simulations, from root finding to or
 
 <br clear="left" />
 
+<img align="left" src="assets/tugasku.svg" width="64" alt="" />
+
+**TugasKu**<br />
+Task manager for university students, with sub-task progress, a deadline calendar, and Google Calendar and Tasks sync.<br />
+<sub>React, TypeScript, and Firebase</sub>
+
+<br clear="left" />
+
+<img align="left" src="assets/dompetku.svg" width="64" alt="" />
+
+**DompetKu**<br />
+Personal finance app where every rupiah has a wallet and a purpose, recorded by chatting in everyday Indonesian.<br />
+<sub>React, TypeScript, and Firebase</sub>
+
+<br clear="left" />
+
 <img align="left" src="assets/finance.svg" width="64" alt="" />
 
 **[Finance Airy](https://finance-airy.com/)**<br />
