@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/cat-anime-1.webp" width="240" alt="An orange tabby cat sits and meows, stretches, then strolls along with its tail up" />
+  <img src="assets/cat-portal-1.webp" width="680" alt="An orange tabby cat plays with glowing portals: it leaps into one, drops out of another in mid-air, and walks through a pair that splits it in half" />
 </p>
 
 Hi, I'm **Zasya** 👋 I'm a hobbyist coder who builds small, useful tools first, then figures out the "why" behind the code along the way. Right now I'm sharpening my Next.js, Tailwind CSS, and Firebase.
