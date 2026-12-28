@@ -12,6 +12,14 @@ Hi, I'm **Zasya** 👋 I'm a hobbyist coder who builds small, useful tools first
 
 ## Projects
 
+<img align="left" src="assets/physics.svg" width="64" alt="" />
+
+**[Physics](https://github.com/airy-07/Physics)**<br />
+Collection of numerical methods and physics simulations, from root finding to orbits, the Ising model, and quantum tunneling. Written in Indonesian.<br />
+<sub>Python, MATLAB, Jupyter, and Excel</sub>
+
+<br clear="left" />
+
 <img align="left" src="assets/finance.svg" width="64" alt="" />
 
 **[Finance Airy](https://finance-airy.com/)**<br />
