@@ -30,7 +30,7 @@ AI-powered personal finance app for tracking income, expenses, and everyday budg
 
 <img align="left" src="assets/surat.svg" width="64" alt="" />
 
-**[Surat](https://surat-8ae32.web.app)**<br />
+**Surat**<br />
 Web app for creating and managing official letter numbering records.<br />
 <sub>Firebase</sub>
 
