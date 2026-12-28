@@ -12,6 +12,30 @@ Hi, I'm **Zasya** 👋 I'm a hobbyist coder who builds small, useful tools first
 
 ## Projects
 
+<img align="left" src="assets/physics.svg" width="64" alt="" />
+
+**[Physics](https://github.com/airy-07/Physics)**<br />
+Collection of numerical methods and physics simulations, from root finding to orbits, the Ising model, and quantum tunneling. Written in Indonesian.<br />
+<sub>Python, MATLAB, Jupyter, and Excel</sub>
+
+<br clear="left" />
+
+<img align="left" src="assets/tugasku.svg" width="64" alt="" />
+
+**TugasKu**<br />
+Task manager for university students, with sub-task progress, a deadline calendar, and Google Calendar and Tasks sync.<br />
+<sub>React, TypeScript, and Firebase</sub>
+
+<br clear="left" />
+
+<img align="left" src="assets/dompetku.svg" width="64" alt="" />
+
+**DompetKu**<br />
+Personal finance app where every rupiah has a wallet and a purpose, recorded by chatting in everyday Indonesian.<br />
+<sub>React, TypeScript, and Firebase</sub>
+
+<br clear="left" />
+
 <img align="left" src="assets/finance.svg" width="64" alt="" />
 
 **[Finance Airy](https://finance-airy.com/)**<br />
@@ -22,7 +46,7 @@ AI-powered personal finance app for tracking income, expenses, and everyday budg
 
 <img align="left" src="assets/surat.svg" width="64" alt="" />
 
-**[Surat](https://surat-8ae32.web.app)**<br />
+**Surat**<br />
 Web app for creating and managing official letter numbering records.<br />
 <sub>Firebase</sub>
 
